@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+
+        <header class="header">
+            <h1 class="heading">CSS Unit Converter</h1>
+            <button class="toggle" id="theme-toggle" aria-label="Switch to dark mode">
+                Dark Mode
+            </button>
+        </header>
+
+        <p class="description">Convert any CSS unit instantly. Enter a value, select your starting unit, and see the result in every other unit at once. Adjust the base settings to match your project's root font size and target viewport.</p>
+
+        <section class="base-settings" aria-labelledby="base-settings-heading">
+            <h2 class="section-heading" id="base-settings-heading">Base Settings</h2>
+            <div class="base-settings-row">
+                <div class="setting-row">
+                    <label for="root-font-size">Root Font Size (px):</label>
+                    <input type="number" id="root-font-size" value="16" min="1" />
+                </div>
+                <div class="setting-row">
+                    <label for="viewport-width">Viewport Width (px):</label>
+                    <input type="number" id="viewport-width" value="1440" min="1" />
+                </div>
+                <div class="setting-row">
+                    <label for="viewport-height">Viewport Height (px):</label>
+                    <input type="number" id="viewport-height" value="900" min="1" />
+                </div>
+            </div>
+        </section>
+
+        <section class="convert" aria-labelledby="convert-heading">
+            <h2 class="section-heading" id="convert-heading">Convert</h2>
+            <div class="input-row">
+                <input type="number" id="value-input" placeholder="Enter a value" aria-label="CSS value input" />
+                <select id="unit-select" aria-label="Select unit to convert from">
+                    <option value="px">px</option>
+                    <option value="rem">rem</option>
+                    <option value="em">em</option>
+                    <option value="pt">pt</option>
+                    <option value="cm">cm</option>
+                    <option value="mm">mm</option>
+                    <option value="in">in</option>
+                    <option value="vw">vw</option>
+                    <option value="vh">vh</option>
+                </select>
+            </div>
+        </section>
+
+        <div id="result" class="result" aria-live="polite">
+            <!-- results render here -->
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
